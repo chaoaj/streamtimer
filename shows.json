@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataCheckedOn": "2026-11-25",
+  "dataCheckedOn": "2026-12-23",
   "region": "US",
   "notes": "Edit this file to update Stream Timer, or run tools/update_data.py. type: series | movie (a movie has one entry in episodes: its streaming date). confidence: confirmed | estimated. Dates are YYYY-MM-DD. Prices are USD per month.",
   "services": [
@@ -243,7 +243,7 @@
       "title": "Emily in Paris (Season 6, final)",
       "service": "netflix",
       "confidence": "estimated",
-      "note": "Premieres Dec 24. Episode guides list 10 episodes, all on that day, but Netflix hasn\u2019t confirmed the count.",
+      "note": "Premieres Dec 24. Episode guides list 10 episodes, all on that day, but Netflix hasn’t confirmed the count.",
       "episodes": [
         {
           "n": 1,
@@ -405,7 +405,7 @@
       "title": "Ahsoka (Season 2)",
       "service": "disney",
       "confidence": "estimated",
-      "note": "Premieres Jan 20. 8 episodes. Weekly release is an estimate: Disney hasn\u2019t announced the schedule.",
+      "note": "Premieres Jan 20. 8 episodes. Weekly release is an estimate: Disney hasn’t announced the schedule.",
       "episodes": [
         {
           "n": 1,
@@ -447,7 +447,7 @@
       "title": "THE ONE PIECE (anime)",
       "service": "netflix",
       "confidence": "estimated",
-      "note": "All 7 episodes at once, in February 2027. The exact day isn\u2019t set yet, so it\u2019s shown on Feb 1.",
+      "note": "All 7 episodes at once, in February 2027. The exact day isn’t set yet, so it’s shown on Feb 1.",
       "episodes": [
         {
           "n": 1,
@@ -577,7 +577,7 @@
       "title": "The Rings of Power (Season 3)",
       "service": "prime",
       "confidence": "confirmed",
-      "note": "Running now. Episodes 1\u20134 came out Nov 11, 5\u20136 on Nov 18, and the last two moved up to the evening of Nov 24. All 8 are out, so you can binge now.",
+      "note": "Running now. Episodes 1–4 came out Nov 11, 5–6 on Nov 18, and the last two moved up to the evening of Nov 24. All 8 are out, so you can binge now.",
       "episodes": [
         {
           "n": 1,
@@ -612,7 +612,13 @@
           "date": "2026-11-24"
         }
       ],
-      "type": "series"
+      "type": "series",
+      "sources": {
+        "tvmaze": 33352,
+        "season": 3,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
     },
     {
       "id": "yellowjackets-4",
@@ -662,14 +668,20 @@
           "date": "2027-01-22"
         }
       ],
-      "type": "series"
+      "type": "series",
+      "sources": {
+        "tvmaze": 36672,
+        "season": 4,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
     },
     {
       "id": "marshals-2",
       "title": "Marshals (Season 2)",
       "service": "paramount",
       "confidence": "estimated",
-      "note": "Running now. Airs Sundays on CBS and streams on Paramount+ the next day (dates shown are the Paramount+ days). Episodes 1\u20138 ran Oct 5\u2013Nov 23. Episodes 9\u201318 are announced only for 2027: the Jan 11 restart and the 18-episode total are estimates.",
+      "note": "Running now. Airs Sundays on CBS and streams on Paramount+ the next day (dates shown are the Paramount+ days). Episodes 1–8 ran Oct 5–Nov 23. Episodes 9–18 are announced only for 2027: the Jan 11 restart and the 18-episode total are estimates.",
       "episodes": [
         {
           "n": 1,
@@ -693,19 +705,19 @@
         },
         {
           "n": 6,
-          "date": "2026-11-09"
-        },
-        {
-          "n": 7,
           "date": "2026-11-16"
         },
         {
-          "n": 8,
+          "n": 7,
           "date": "2026-11-23"
         },
         {
+          "n": 8,
+          "date": "2026-11-30"
+        },
+        {
           "n": 9,
-          "date": "2027-01-11"
+          "date": "2026-12-07"
         },
         {
           "n": 10,
@@ -717,23 +729,23 @@
         },
         {
           "n": 12,
-          "date": "2027-02-01"
-        },
-        {
-          "n": 13,
-          "date": "2027-02-08"
-        },
-        {
-          "n": 14,
-          "date": "2027-02-15"
+          "date": "2027-02-22"
         },
         {
           "n": 15,
           "date": "2027-02-22"
         },
         {
+          "n": 13,
+          "date": "2027-03-01"
+        },
+        {
           "n": 16,
           "date": "2027-03-01"
+        },
+        {
+          "n": 14,
+          "date": "2027-03-08"
         },
         {
           "n": 17,
@@ -744,7 +756,13 @@
           "date": "2027-03-15"
         }
       ],
-      "type": "series"
+      "type": "series",
+      "sources": {
+        "tvmaze": 84526,
+        "season": 2,
+        "streamOffsetDays": 1,
+        "checked": "2026-12-23"
+      }
     },
     {
       "id": "the-man-with-the-bag-movie",
@@ -787,6 +805,830 @@
           "date": "2026-12-18"
         }
       ]
+    },
+    {
+      "id": "emily-in-paris-6",
+      "title": "Emily in Paris (Season 6)",
+      "service": "netflix",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Dec 24, 2026. 10 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2026-12-24"
+        },
+        {
+          "n": 2,
+          "date": "2026-12-24"
+        },
+        {
+          "n": 3,
+          "date": "2026-12-24"
+        },
+        {
+          "n": 4,
+          "date": "2026-12-24"
+        },
+        {
+          "n": 5,
+          "date": "2026-12-24"
+        },
+        {
+          "n": 6,
+          "date": "2026-12-24"
+        },
+        {
+          "n": 7,
+          "date": "2026-12-24"
+        },
+        {
+          "n": 8,
+          "date": "2026-12-24"
+        },
+        {
+          "n": 9,
+          "date": "2026-12-24"
+        },
+        {
+          "n": 10,
+          "date": "2026-12-24"
+        }
+      ],
+      "sources": {
+        "tvmaze": 41632,
+        "season": 6,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "harry-potter-1-2",
+      "title": "Harry Potter (Season 1)",
+      "service": "hbomax",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Dec 25, 2026. 8 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2026-12-25"
+        },
+        {
+          "n": 2,
+          "date": "2026-12-25"
+        },
+        {
+          "n": 3,
+          "date": "2027-01-03"
+        },
+        {
+          "n": 4,
+          "date": "2027-01-10"
+        },
+        {
+          "n": 5,
+          "date": "2027-01-17"
+        },
+        {
+          "n": 6,
+          "date": "2027-01-24"
+        },
+        {
+          "n": 7,
+          "date": "2027-01-31"
+        },
+        {
+          "n": 8,
+          "date": "2027-02-07"
+        }
+      ],
+      "sources": {
+        "tvmaze": 68803,
+        "season": 1,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "the-day-1",
+      "title": "The Day (Season 1)",
+      "service": "paramount",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Dec 31, 2026. 8 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2026-12-31"
+        },
+        {
+          "n": 2,
+          "date": "2026-12-31"
+        },
+        {
+          "n": 3,
+          "date": "2026-12-31"
+        },
+        {
+          "n": 4,
+          "date": "2026-12-31"
+        },
+        {
+          "n": 5,
+          "date": "2027-01-07"
+        },
+        {
+          "n": 6,
+          "date": "2027-01-07"
+        },
+        {
+          "n": 7,
+          "date": "2027-01-07"
+        },
+        {
+          "n": 8,
+          "date": "2027-01-07"
+        }
+      ],
+      "sources": {
+        "tvmaze": 91281,
+        "season": 1,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "the-twin-1",
+      "title": "The Twin (Season 1)",
+      "service": "netflix",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 01, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-01"
+        }
+      ],
+      "sources": {
+        "tvmaze": 75360,
+        "season": 1,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "days-of-our-lives-2027",
+      "title": "Days of Our Lives (Season 2027)",
+      "service": "peacock",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 01, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-01"
+        }
+      ],
+      "sources": {
+        "tvmaze": 812,
+        "season": 2027,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "the-wanted-man-1",
+      "title": "The Wanted Man (Season 1)",
+      "service": "apple",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 06, 2027. 8 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-06"
+        },
+        {
+          "n": 2,
+          "date": "2027-01-06"
+        },
+        {
+          "n": 3,
+          "date": "2027-01-13"
+        },
+        {
+          "n": 4,
+          "date": "2027-01-20"
+        },
+        {
+          "n": 5,
+          "date": "2027-01-27"
+        },
+        {
+          "n": 6,
+          "date": "2027-02-03"
+        },
+        {
+          "n": 7,
+          "date": "2027-02-10"
+        },
+        {
+          "n": 8,
+          "date": "2027-02-17"
+        }
+      ],
+      "sources": {
+        "tvmaze": 84521,
+        "season": 1,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "the-pitt-3-2",
+      "title": "The Pitt (Season 3)",
+      "service": "hbomax",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 07, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-07"
+        }
+      ],
+      "sources": {
+        "tvmaze": 75632,
+        "season": 3,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "poser-1",
+      "title": "Poser (Season 1)",
+      "service": "netflix",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 07, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-07"
+        }
+      ],
+      "sources": {
+        "tvmaze": 89705,
+        "season": 1,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "your-friendly-neighborhood-spider-man-2",
+      "title": "Your Friendly Neighborhood Spider-Man (Season 2)",
+      "service": "disney",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 13, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-13"
+        }
+      ],
+      "sources": {
+        "tvmaze": 58952,
+        "season": 2,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "criminal-1",
+      "title": "Criminal (Season 1)",
+      "service": "prime",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 13, 2027. 8 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-13"
+        },
+        {
+          "n": 2,
+          "date": "2027-01-13"
+        },
+        {
+          "n": 3,
+          "date": "2027-01-13"
+        },
+        {
+          "n": 4,
+          "date": "2027-01-13"
+        },
+        {
+          "n": 5,
+          "date": "2027-01-27"
+        },
+        {
+          "n": 6,
+          "date": "2027-01-27"
+        },
+        {
+          "n": 7,
+          "date": "2027-01-27"
+        },
+        {
+          "n": 8,
+          "date": "2027-01-27"
+        }
+      ],
+      "sources": {
+        "tvmaze": 73877,
+        "season": 1,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "the-spot-1",
+      "title": "The Spot (Season 1)",
+      "service": "hulu",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 13, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-13"
+        }
+      ],
+      "sources": {
+        "tvmaze": 79197,
+        "season": 1,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "3-body-problem-2",
+      "title": "3 Body Problem (Season 2)",
+      "service": "netflix",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 14, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-14"
+        }
+      ],
+      "sources": {
+        "tvmaze": 53277,
+        "season": 2,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "grown-ups-1",
+      "title": "Grown Ups (Season 1)",
+      "service": "netflix",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 14, 2027. 8 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-14"
+        },
+        {
+          "n": 2,
+          "date": "2027-01-14"
+        },
+        {
+          "n": 3,
+          "date": "2027-01-14"
+        },
+        {
+          "n": 4,
+          "date": "2027-01-14"
+        },
+        {
+          "n": 5,
+          "date": "2027-01-14"
+        },
+        {
+          "n": 6,
+          "date": "2027-01-14"
+        },
+        {
+          "n": 7,
+          "date": "2027-01-14"
+        },
+        {
+          "n": 8,
+          "date": "2027-01-14"
+        }
+      ],
+      "sources": {
+        "tvmaze": 87064,
+        "season": 1,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "mayor-of-kingstown-5",
+      "title": "Mayor of Kingstown (Season 5)",
+      "service": "paramount",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 15, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-15"
+        }
+      ],
+      "sources": {
+        "tvmaze": 45840,
+        "season": 5,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-eye-samurai-2",
+      "title": "Blue Eye Samurai (Season 2)",
+      "service": "netflix",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 19, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-19"
+        }
+      ],
+      "sources": {
+        "tvmaze": 51112,
+        "season": 2,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ahsoka-2-2",
+      "title": "Ahsoka (Season 2)",
+      "service": "disney",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 20, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-20"
+        }
+      ],
+      "sources": {
+        "tvmaze": 52343,
+        "season": 2,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "the-ms-pat-show-6",
+      "title": "The Ms. Pat Show (Season 6)",
+      "service": "paramount",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 20, 2027. 2 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-20"
+        },
+        {
+          "n": 2,
+          "date": "2027-01-20"
+        }
+      ],
+      "sources": {
+        "tvmaze": 56678,
+        "season": 6,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bloodaxe-1",
+      "title": "Bloodaxe (Season 1)",
+      "service": "prime",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 20, 2027. 8 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-20"
+        },
+        {
+          "n": 2,
+          "date": "2027-01-20"
+        },
+        {
+          "n": 3,
+          "date": "2027-01-20"
+        },
+        {
+          "n": 4,
+          "date": "2027-01-20"
+        },
+        {
+          "n": 5,
+          "date": "2027-01-20"
+        },
+        {
+          "n": 6,
+          "date": "2027-01-20"
+        },
+        {
+          "n": 7,
+          "date": "2027-01-20"
+        },
+        {
+          "n": 8,
+          "date": "2027-01-20"
+        }
+      ],
+      "sources": {
+        "tvmaze": 83084,
+        "season": 1,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ginny-georgia-4",
+      "title": "Ginny & Georgia (Season 4)",
+      "service": "netflix",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 21, 2027. 10 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-21"
+        },
+        {
+          "n": 2,
+          "date": "2027-01-21"
+        },
+        {
+          "n": 3,
+          "date": "2027-01-21"
+        },
+        {
+          "n": 4,
+          "date": "2027-01-21"
+        },
+        {
+          "n": 5,
+          "date": "2027-01-21"
+        },
+        {
+          "n": 6,
+          "date": "2027-01-21"
+        },
+        {
+          "n": 7,
+          "date": "2027-01-21"
+        },
+        {
+          "n": 8,
+          "date": "2027-01-21"
+        },
+        {
+          "n": 9,
+          "date": "2027-01-21"
+        },
+        {
+          "n": 10,
+          "date": "2027-01-21"
+        }
+      ],
+      "sources": {
+        "tvmaze": 47549,
+        "season": 4,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "neuromancer-1",
+      "title": "Neuromancer (Season 1)",
+      "service": "apple",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 22, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-22"
+        }
+      ],
+      "sources": {
+        "tvmaze": 75029,
+        "season": 1,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ncis-sydney-4",
+      "title": "NCIS: Sydney (Season 4)",
+      "service": "paramount",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 26, 2027. 6 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-26"
+        },
+        {
+          "n": 2,
+          "date": "2027-02-02"
+        },
+        {
+          "n": 3,
+          "date": "2027-02-09"
+        },
+        {
+          "n": 4,
+          "date": "2027-02-16"
+        },
+        {
+          "n": 5,
+          "date": "2027-02-23"
+        },
+        {
+          "n": 6,
+          "date": "2027-03-02"
+        }
+      ],
+      "sources": {
+        "tvmaze": 60547,
+        "season": 4,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "free-bert-2",
+      "title": "Free Bert (Season 2)",
+      "service": "netflix",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Jan 28, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-01-28"
+        }
+      ],
+      "sources": {
+        "tvmaze": 89153,
+        "season": 2,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gabby-s-dollhouse-15",
+      "title": "Gabby's Dollhouse (Season 15)",
+      "service": "netflix",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Feb 01, 2027. 1 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-02-01"
+        }
+      ],
+      "sources": {
+        "tvmaze": 51222,
+        "season": 15,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "slumberkins-2",
+      "title": "Slumberkins (Season 2)",
+      "service": "apple",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Feb 05, 2027. 9 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-02-05"
+        },
+        {
+          "n": 2,
+          "date": "2027-02-05"
+        },
+        {
+          "n": 3,
+          "date": "2027-02-05"
+        },
+        {
+          "n": 4,
+          "date": "2027-02-05"
+        },
+        {
+          "n": 5,
+          "date": "2027-02-05"
+        },
+        {
+          "n": 6,
+          "date": "2027-02-05"
+        },
+        {
+          "n": 7,
+          "date": "2027-02-05"
+        },
+        {
+          "n": 8,
+          "date": "2027-02-05"
+        },
+        {
+          "n": 9,
+          "date": "2027-02-05"
+        }
+      ],
+      "sources": {
+        "tvmaze": 64284,
+        "season": 2,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barbershop-1",
+      "title": "Barbershop (Season 1)",
+      "service": "prime",
+      "type": "series",
+      "confidence": "confirmed",
+      "note": "New season premiering Feb 10, 2027. 8 episodes listed on TVmaze so far.",
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-02-10"
+        },
+        {
+          "n": 2,
+          "date": "2027-02-10"
+        },
+        {
+          "n": 3,
+          "date": "2027-02-10"
+        },
+        {
+          "n": 4,
+          "date": "2027-02-10"
+        },
+        {
+          "n": 5,
+          "date": "2027-02-10"
+        },
+        {
+          "n": 6,
+          "date": "2027-02-10"
+        },
+        {
+          "n": 7,
+          "date": "2027-02-10"
+        },
+        {
+          "n": 8,
+          "date": "2027-02-10"
+        }
+      ],
+      "sources": {
+        "tvmaze": 91117,
+        "season": 1,
+        "streamOffsetDays": 0,
+        "checked": "2026-12-23"
+      }
     }
   ]
 }
